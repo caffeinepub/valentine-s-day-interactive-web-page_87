@@ -1,0 +1,49 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Valentine theme-switch micro-animation",
+  "requirements": [
+    {
+      "id": "REQ-5",
+      "summary": "Trigger a brief, subtle decorative animation on the Valentine page when the user switches themes via ThemeSelector without affecting usability, layout, or immediate theme application, and respect reduced-motion preferences.",
+      "acceptanceCriteria": [
+        "Switching themes from the ThemeSelector triggers a brief, subtle animation (< 1s) that does not block clicks or keyboard interaction.",
+        "The theme switch still applies immediately (CSS variables update as before), and the animation is purely decorative.",
+        "Animation works on both desktop and mobile (including touch selection) and does not cause noticeable layout shift.",
+        "If the user has reduced motion enabled (prefers-reduced-motion), the animation is disabled or significantly minimized."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/ThemeSelector.tsx",
+          "operation": "modify",
+          "description": "Add an optional callback prop (e.g., onThemeChanged) that is invoked after the internal setTheme call, so the Valentine page can react to theme switches without changing the existing theming behavior."
+        },
+        {
+          "path": "frontend/src/pages/ValentinePage.tsx",
+          "operation": "modify",
+          "description": "Wire a theme-switch handler into ThemeSelector that triggers a short-lived, non-interactive animation layer near the selector (e.g., sparkle/heart burst overlay) using local state and a timeout; ensure the handler skips or minimizes the effect when prefers-reduced-motion is enabled and that the overlay uses pointer-events-none to avoid blocking interaction."
+        }
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "summary": "Implement the animation styling using the existing Tailwind/CSS setup and scope it to the Valentine page only.",
+      "acceptanceCriteria": [
+        "Any new keyframes/classes are defined in a project-appropriate place (e.g., frontend/src/index.css) and do not override unrelated global styles.",
+        "The Valentine page (frontend/src/pages/ValentinePage.tsx) continues to render and behave as it does today (floating hearts, Yes/No behavior, success state), with the added animation layered on unobtrusively."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Define scoped Valentine-only animation keyframes/classes (e.g., valentine theme-switch burst/wash utilities) inside the existing @layer utilities, including a prefers-reduced-motion media rule to disable or significantly reduce the animation."
+        },
+        {
+          "path": "frontend/src/pages/ValentinePage.tsx",
+          "operation": "modify",
+          "description": "Apply the new Valentine-scoped animation classes only within the Valentine page by rendering the overlay element(s) conditionally during the theme-switch animation window, ensuring they are positioned absolutely and do not introduce layout shift or alter existing hearts/Yes-No/success behavior."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "kind": "build_request",
+  "title": "Add a small sweet interaction animation on the Valentine page",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-5",
+      "text": "Add a small, unobtrusive animation that enhances interaction on the Valentine page, triggered when the user switches themes via the ThemeSelector (e.g., a brief pulse/sparkle/heart-burst near the selector or a short page-wide color wash), without disrupting existing page layout or usability.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-3"
+        ],
+        "quotes": [
+          "Hope the new cute themes feel right—want to add a small animation to make the interaction even sweeter?"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Switching themes from the ThemeSelector triggers a brief, subtle animation (< 1s) that does not block clicks or keyboard interaction.",
+        "The theme switch still applies immediately (CSS variables update as before), and the animation is purely decorative.",
+        "Animation works on both desktop and mobile (including touch selection) and does not cause noticeable layout shift.",
+        "If the user has reduced motion enabled (prefers-reduced-motion), the animation is disabled or significantly minimized."
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Ensure the new animation styling is implemented using the existing Tailwind/CSS setup (e.g., utilities and/or additions to frontend/src/index.css) and is applied only within the Valentine page experience.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "Yes"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Any new keyframes/classes are defined in a project-appropriate place (e.g., frontend/src/index.css) and do not override unrelated global styles.",
+        "The Valentine page (frontend/src/pages/ValentinePage.tsx) continues to render and behave as it does today (floating hearts, Yes/No behavior, success state), with the added animation layered on unobtrusively."
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not modify files under frontend/src/components/ui (read-only).",
+    "Do not modify immutable frontend hook entrypoints (frontend/src/hooks/useInternetIdentity.ts, frontend/src/hooks/useInternetIdentity.tsx, frontend/src/hooks/useActor.ts, frontend/src/main.tsx).",
+    "Backend is out of scope for this change (no Motoko changes required).",
+    "Use English for any user-facing text."
+  ],
+  "nonGoals": [
+    "Adding new themes or changing existing theme palettes/tokens.",
+    "Adding backend persistence beyond the existing localStorage theme persistence.",
+    "Adding sound effects, haptics, or any real-time/networked interactions."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

@@ -1,2 +1,3 @@
-# valentine-s-day-interactive-web-page_87
-Exported from Caffeine project: Add multiple cute theme options to the Valentine page
+## 
+
+To run app build and run docker image: `docker build -t app . docker run -it --network host app`

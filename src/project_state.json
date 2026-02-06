@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 5,
+  "summary": "Interactive romantic page web app with customizable styling/themes.",
+  "architectural_notes": [],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-implement-a-theme-system-that-supports-multiple-distinct-cute-themes-by-swapping-the-existing-css-variable-tokens-e-g-romantic-primary-romantic-accent-background-foreground-etc-without-changing-component-markup-throughout-the-app",
+      "title": "Implement a theme system that supports multiple distinct \"cute\" themes by swapping the existing CSS variable tokens (e.g., --romantic-primary, --romantic-accent, --background, --foreground, etc.) without changing component markup throughout the app.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-small-unobtrusive-theme-selector-ui-on-the-valentine-page-that-lets-the-user-switch-between-the-available-cute-themes-at-runtime",
+      "title": "Add a small, unobtrusive theme selector UI on the Valentine page that lets the user switch between the available cute themes at runtime.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-persist-the-user-s-selected-theme-in-the-browser-so-it-is-restored-on-revisit-refresh",
+      "title": "Persist the user’s selected theme in the browser so it is restored on revisit/refresh.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-define-a-coherent-visual-direction-for-the-new-cute-themes-color-palettes-and-overall-vibe-and-apply-it-consistently-across-the-page-background-hearts-buttons-text-footer",
+      "title": "Define a coherent visual direction for the new cute themes (color palettes and overall vibe) and apply it consistently across the page (background, hearts, buttons, text, footer).",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-small-unobtrusive-animation-that-enhances-interaction-on-the-valentine-page-triggered-when-the-user-switches-themes-via-the-themeselector-e-g-a-brief-pulse-sparkle-heart-burst-near-the-selector-or-a-short-page-wide-color-wash-without-disrupting-existing-page-layout-or-usability",
+      "title": "Add a small, unobtrusive animation that enhances interaction on the Valentine page, triggered when the user switches themes via the ThemeSelector (e.g., a brief pulse/sparkle/heart-burst near the selector or a short page-wide color wash), without disrupting existing page layout or usability.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-ensure-the-new-animation-styling-is-implemented-using-the-existing-tailwind-css-setup-e-g-utilities-and-or-additions-to-frontend-src-index-css-and-is-applied-only-within-the-valentine-page-experience",
+      "title": "Ensure the new animation styling is implemented using the existing Tailwind/CSS setup (e.g., utilities and/or additions to frontend/src/index.css) and is applied only within the Valentine page experience.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Add more cute themes (additional styling/theme options) to the interactive romantic page.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Add a small, sweet/unobtrusive animation to enhance interactions on the Valentine page (e.g., when switching themes or interacting with UI).",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "projectName": "Add multiple cute theme options to the Valentine page",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

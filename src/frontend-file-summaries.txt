@@ -1,0 +1,11 @@
+{
+  "frontend/src/App.tsx": "Main application component that wraps the Valentine's page with ThemeProvider and renders footer with caffeine.ai attribution.",
+  "frontend/src/pages/ValentinePage.tsx": "Interactive Valentine's Day page with theme selector, floating hearts, Yes/No buttons (No button moves away on hover), success screen with meme image, and a decorative heart/sparkle burst animation that triggers when themes are switched.",
+  "frontend/src/index.css": "Global styles with multi-theme OKLCH color system (romantic, candy, peach, mint, lavender), custom animations for floating hearts, heartbeat effects, fade-in transitions, and Valentine-specific theme-switch burst animations with reduced-motion support.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with romantic color tokens (romantic-primary, romantic-accent, romantic-bg, romantic-text, romantic-light) for the Valentine's theme.",
+  "frontend/src/hooks/useQueries.ts": "Empty file as no backend queries are needed for this client-side only application.",
+  "frontend/src/contexts/theme.tsx": "Theme context provider that manages the current theme state, applies theme to document element via data-theme attribute, and persists theme selection to localStorage.",
+  "frontend/src/lib/themes.ts": "Theme definitions and utilities including theme IDs, names, emojis, and validation functions for the five cute themes (romantic, candy, peach, mint, lavender).",
+  "frontend/src/lib/themeStorage.ts": "Utilities for persisting and loading theme selection from localStorage with safe fallback handling.",
+  "frontend/src/components/ThemeSelector.tsx": "Dropdown menu component for selecting themes with optional onThemeChanged callback prop that fires after theme selection, displays current theme with emoji and name, positioned unobtrusively in the top-right corner with proper TypeScript typing for ThemeId."
+}

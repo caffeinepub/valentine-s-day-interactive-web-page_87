@@ -1,0 +1,477 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --radius: 0.625rem;
+        
+        /* Romantic pink theme (default) */
+        --romantic-primary: 0.75 0.18 350;
+        --romantic-accent: 0.65 0.22 340;
+        --romantic-bg: 0.98 0.02 350;
+        --romantic-text: 0.35 0.08 350;
+        --romantic-light: 0.95 0.05 350;
+        
+        --background: 0.98 0.02 350;
+        --foreground: 0.35 0.08 350;
+        --card: 1 0 0;
+        --card-foreground: 0.35 0.08 350;
+        --popover: 1 0 0;
+        --popover-foreground: 0.35 0.08 350;
+        --primary: 0.75 0.18 350;
+        --primary-foreground: 0.985 0 0;
+        --secondary: 0.95 0.05 350;
+        --secondary-foreground: 0.35 0.08 350;
+        --muted: 0.95 0.05 350;
+        --muted-foreground: 0.556 0.08 350;
+        --accent: 0.65 0.22 340;
+        --accent-foreground: 0.985 0 0;
+        --destructive: 0.577 0.245 27.325;
+        --destructive-foreground: 0.985 0 0;
+        --border: 0.90 0.05 350;
+        --input: 0.90 0.05 350;
+        --ring: 0.75 0.18 350;
+        --chart-1: 0.75 0.18 350;
+        --chart-2: 0.65 0.22 340;
+        --chart-3: 0.85 0.12 355;
+        --chart-4: 0.70 0.20 345;
+        --chart-5: 0.80 0.15 352;
+        --sidebar: 0.985 0 0;
+        --sidebar-foreground: 0.35 0.08 350;
+        --sidebar-primary: 0.75 0.18 350;
+        --sidebar-primary-foreground: 0.985 0 0;
+        --sidebar-accent: 0.95 0.05 350;
+        --sidebar-accent-foreground: 0.35 0.08 350;
+        --sidebar-border: 0.90 0.05 350;
+        --sidebar-ring: 0.75 0.18 350;
+    }
+
+    /* Candy theme - bright pink and yellow pastels */
+    [data-theme="candy"] {
+        --romantic-primary: 0.72 0.22 340;
+        --romantic-accent: 0.82 0.18 85;
+        --romantic-bg: 0.97 0.03 340;
+        --romantic-text: 0.40 0.10 340;
+        --romantic-light: 0.93 0.08 340;
+        
+        --background: 0.97 0.03 340;
+        --foreground: 0.40 0.10 340;
+        --card: 1 0 0;
+        --card-foreground: 0.40 0.10 340;
+        --popover: 1 0 0;
+        --popover-foreground: 0.40 0.10 340;
+        --primary: 0.72 0.22 340;
+        --primary-foreground: 0.985 0 0;
+        --secondary: 0.93 0.08 340;
+        --secondary-foreground: 0.40 0.10 340;
+        --muted: 0.93 0.08 340;
+        --muted-foreground: 0.60 0.10 340;
+        --accent: 0.82 0.18 85;
+        --accent-foreground: 0.30 0.08 85;
+        --border: 0.88 0.08 340;
+        --input: 0.88 0.08 340;
+        --ring: 0.72 0.22 340;
+    }
+
+    /* Peach theme - warm peachy orange pastels */
+    [data-theme="peach"] {
+        --romantic-primary: 0.75 0.16 45;
+        --romantic-accent: 0.80 0.20 30;
+        --romantic-bg: 0.97 0.03 50;
+        --romantic-text: 0.40 0.08 40;
+        --romantic-light: 0.92 0.08 45;
+        
+        --background: 0.97 0.03 50;
+        --foreground: 0.40 0.08 40;
+        --card: 1 0 0;
+        --card-foreground: 0.40 0.08 40;
+        --popover: 1 0 0;
+        --popover-foreground: 0.40 0.08 40;
+        --primary: 0.75 0.16 45;
+        --primary-foreground: 0.985 0 0;
+        --secondary: 0.92 0.08 45;
+        --secondary-foreground: 0.40 0.08 40;
+        --muted: 0.92 0.08 45;
+        --muted-foreground: 0.60 0.08 40;
+        --accent: 0.80 0.20 30;
+        --accent-foreground: 0.985 0 0;
+        --border: 0.88 0.08 45;
+        --input: 0.88 0.08 45;
+        --ring: 0.75 0.16 45;
+    }
+
+    /* Mint theme - fresh mint green pastels */
+    [data-theme="mint"] {
+        --romantic-primary: 0.70 0.16 160;
+        --romantic-accent: 0.75 0.18 145;
+        --romantic-bg: 0.97 0.03 160;
+        --romantic-text: 0.35 0.08 160;
+        --romantic-light: 0.92 0.08 160;
+        
+        --background: 0.97 0.03 160;
+        --foreground: 0.35 0.08 160;
+        --card: 1 0 0;
+        --card-foreground: 0.35 0.08 160;
+        --popover: 1 0 0;
+        --popover-foreground: 0.35 0.08 160;
+        --primary: 0.70 0.16 160;
+        --primary-foreground: 0.985 0 0;
+        --secondary: 0.92 0.08 160;
+        --secondary-foreground: 0.35 0.08 160;
+        --muted: 0.92 0.08 160;
+        --muted-foreground: 0.55 0.08 160;
+        --accent: 0.75 0.18 145;
+        --accent-foreground: 0.985 0 0;
+        --border: 0.88 0.08 160;
+        --input: 0.88 0.08 160;
+        --ring: 0.70 0.16 160;
+    }
+
+    /* Lavender theme - soft lavender purple pastels */
+    [data-theme="lavender"] {
+        --romantic-primary: 0.68 0.16 290;
+        --romantic-accent: 0.73 0.18 275;
+        --romantic-bg: 0.97 0.03 290;
+        --romantic-text: 0.38 0.08 290;
+        --romantic-light: 0.92 0.08 290;
+        
+        --background: 0.97 0.03 290;
+        --foreground: 0.38 0.08 290;
+        --card: 1 0 0;
+        --card-foreground: 0.38 0.08 290;
+        --popover: 1 0 0;
+        --popover-foreground: 0.38 0.08 290;
+        --primary: 0.68 0.16 290;
+        --primary-foreground: 0.985 0 0;
+        --secondary: 0.92 0.08 290;
+        --secondary-foreground: 0.38 0.08 290;
+        --muted: 0.92 0.08 290;
+        --muted-foreground: 0.58 0.08 290;
+        --accent: 0.73 0.18 275;
+        --accent-foreground: 0.985 0 0;
+        --border: 0.88 0.08 290;
+        --input: 0.88 0.08 290;
+        --ring: 0.68 0.16 290;
+    }
+
+    .dark {
+        --romantic-primary: 0.75 0.18 350;
+        --romantic-accent: 0.65 0.22 340;
+        --romantic-bg: 0.20 0.08 350;
+        --romantic-text: 0.90 0.05 350;
+        --romantic-light: 0.30 0.08 350;
+        
+        --background: 0.20 0.08 350;
+        --foreground: 0.90 0.05 350;
+        --card: 0.25 0.08 350;
+        --card-foreground: 0.90 0.05 350;
+        --popover: 0.25 0.08 350;
+        --popover-foreground: 0.90 0.05 350;
+        --primary: 0.75 0.18 350;
+        --primary-foreground: 0.985 0 0;
+        --secondary: 0.30 0.08 350;
+        --secondary-foreground: 0.90 0.05 350;
+        --muted: 0.30 0.08 350;
+        --muted-foreground: 0.65 0.08 350;
+        --accent: 0.65 0.22 340;
+        --accent-foreground: 0.985 0 0;
+        --destructive: 0.704 0.191 22.216;
+        --destructive-foreground: 0.205 0 0;
+        --border: 0.35 0.08 350;
+        --input: 0.35 0.08 350;
+        --ring: 0.75 0.18 350;
+        --chart-1: 0.75 0.18 350;
+        --chart-2: 0.65 0.22 340;
+        --chart-3: 0.85 0.12 355;
+        --chart-4: 0.70 0.20 345;
+        --chart-5: 0.80 0.15 352;
+        --sidebar: 0.25 0.08 350;
+        --sidebar-foreground: 0.90 0.05 350;
+        --sidebar-primary: 0.75 0.18 350;
+        --sidebar-primary-foreground: 0.985 0 0;
+        --sidebar-accent: 0.30 0.08 350;
+        --sidebar-accent-foreground: 0.90 0.05 350;
+        --sidebar-border: 0.35 0.08 350;
+        --sidebar-ring: 0.75 0.18 350;
+    }
+
+    .dark[data-theme="candy"] {
+        --romantic-primary: 0.72 0.22 340;
+        --romantic-accent: 0.75 0.18 85;
+        --romantic-bg: 0.22 0.10 340;
+        --romantic-text: 0.88 0.08 340;
+        --romantic-light: 0.32 0.10 340;
+        
+        --background: 0.22 0.10 340;
+        --foreground: 0.88 0.08 340;
+        --card: 0.28 0.10 340;
+        --card-foreground: 0.88 0.08 340;
+        --popover: 0.28 0.10 340;
+        --popover-foreground: 0.88 0.08 340;
+        --primary: 0.72 0.22 340;
+        --primary-foreground: 0.985 0 0;
+        --secondary: 0.32 0.10 340;
+        --secondary-foreground: 0.88 0.08 340;
+        --muted: 0.32 0.10 340;
+        --muted-foreground: 0.65 0.10 340;
+        --accent: 0.75 0.18 85;
+        --accent-foreground: 0.20 0.08 85;
+        --border: 0.38 0.10 340;
+        --input: 0.38 0.10 340;
+        --ring: 0.72 0.22 340;
+    }
+
+    .dark[data-theme="peach"] {
+        --romantic-primary: 0.75 0.16 45;
+        --romantic-accent: 0.78 0.20 30;
+        --romantic-bg: 0.22 0.08 40;
+        --romantic-text: 0.88 0.08 45;
+        --romantic-light: 0.32 0.08 45;
+        
+        --background: 0.22 0.08 40;
+        --foreground: 0.88 0.08 45;
+        --card: 0.28 0.08 40;
+        --card-foreground: 0.88 0.08 45;
+        --popover: 0.28 0.08 40;
+        --popover-foreground: 0.88 0.08 45;
+        --primary: 0.75 0.16 45;
+        --primary-foreground: 0.985 0 0;
+        --secondary: 0.32 0.08 45;
+        --secondary-foreground: 0.88 0.08 45;
+        --muted: 0.32 0.08 45;
+        --muted-foreground: 0.65 0.08 40;
+        --accent: 0.78 0.20 30;
+        --accent-foreground: 0.985 0 0;
+        --border: 0.38 0.08 45;
+        --input: 0.38 0.08 45;
+        --ring: 0.75 0.16 45;
+    }
+
+    .dark[data-theme="mint"] {
+        --romantic-primary: 0.70 0.16 160;
+        --romantic-accent: 0.73 0.18 145;
+        --romantic-bg: 0.20 0.08 160;
+        --romantic-text: 0.88 0.08 160;
+        --romantic-light: 0.30 0.08 160;
+        
+        --background: 0.20 0.08 160;
+        --foreground: 0.88 0.08 160;
+        --card: 0.26 0.08 160;
+        --card-foreground: 0.88 0.08 160;
+        --popover: 0.26 0.08 160;
+        --popover-foreground: 0.88 0.08 160;
+        --primary: 0.70 0.16 160;
+        --primary-foreground: 0.985 0 0;
+        --secondary: 0.30 0.08 160;
+        --secondary-foreground: 0.88 0.08 160;
+        --muted: 0.30 0.08 160;
+        --muted-foreground: 0.63 0.08 160;
+        --accent: 0.73 0.18 145;
+        --accent-foreground: 0.985 0 0;
+        --border: 0.36 0.08 160;
+        --input: 0.36 0.08 160;
+        --ring: 0.70 0.16 160;
+    }
+
+    .dark[data-theme="lavender"] {
+        --romantic-primary: 0.68 0.16 290;
+        --romantic-accent: 0.71 0.18 275;
+        --romantic-bg: 0.20 0.08 290;
+        --romantic-text: 0.88 0.08 290;
+        --romantic-light: 0.30 0.08 290;
+        
+        --background: 0.20 0.08 290;
+        --foreground: 0.88 0.08 290;
+        --card: 0.26 0.08 290;
+        --card-foreground: 0.88 0.08 290;
+        --popover: 0.26 0.08 290;
+        --popover-foreground: 0.88 0.08 290;
+        --primary: 0.68 0.16 290;
+        --primary-foreground: 0.985 0 0;
+        --secondary: 0.30 0.08 290;
+        --secondary-foreground: 0.88 0.08 290;
+        --muted: 0.30 0.08 290;
+        --muted-foreground: 0.63 0.08 290;
+        --accent: 0.71 0.18 275;
+        --accent-foreground: 0.985 0 0;
+        --border: 0.36 0.08 290;
+        --input: 0.36 0.08 290;
+        --ring: 0.68 0.16 290;
+    }
+
+    * {
+        @apply border-border;
+    }
+    body {
+        @apply bg-background text-foreground;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+}
+
+@layer utilities {
+    /* Romantic theme animations */
+    @keyframes float-up {
+        0% {
+            transform: translateY(100vh) rotate(0deg);
+            opacity: 0;
+        }
+        10% {
+            opacity: 1;
+        }
+        90% {
+            opacity: 1;
+        }
+        100% {
+            transform: translateY(-100vh) rotate(360deg);
+            opacity: 0;
+        }
+    }
+
+    @keyframes heartbeat {
+        0%, 100% {
+            transform: scale(1);
+        }
+        10%, 30% {
+            transform: scale(1.1);
+        }
+        20%, 40% {
+            transform: scale(1);
+        }
+    }
+
+    @keyframes fade-in {
+        from {
+            opacity: 0;
+            transform: translateY(-20px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    @keyframes scale-in {
+        from {
+            opacity: 0;
+            transform: scale(0.8);
+        }
+        to {
+            opacity: 1;
+            transform: scale(1);
+        }
+    }
+
+    /* Valentine theme-switch burst animation */
+    @keyframes valentine-burst-heart {
+        0% {
+            transform: translate(-50%, 0) scale(0.3) rotate(0deg);
+            opacity: 0;
+        }
+        20% {
+            opacity: 1;
+        }
+        100% {
+            transform: translate(calc(-50% + var(--burst-x, 0px)), var(--burst-y, 200px)) scale(0.8) rotate(360deg);
+            opacity: 0;
+        }
+    }
+
+    @keyframes valentine-burst-sparkle {
+        0% {
+            transform: translate(-50%, 0) scale(0.2) rotate(0deg);
+            opacity: 0;
+        }
+        30% {
+            opacity: 1;
+        }
+        100% {
+            transform: translate(calc(-50% + var(--burst-x, 0px)), var(--burst-y, 180px)) scale(0.6) rotate(180deg);
+            opacity: 0;
+        }
+    }
+
+    .animate-float-up {
+        animation: float-up 15s linear infinite;
+    }
+
+    .animate-heartbeat {
+        animation: heartbeat 1.5s ease-in-out infinite;
+    }
+
+    .animate-fade-in {
+        animation: fade-in 0.8s ease-out forwards;
+    }
+
+    .animate-fade-in-delayed {
+        animation: fade-in 0.8s ease-out 0.3s forwards;
+        opacity: 0;
+    }
+
+    .animate-fade-in-delayed-more {
+        animation: fade-in 0.8s ease-out 0.6s forwards;
+        opacity: 0;
+    }
+
+    .animate-scale-in {
+        animation: scale-in 0.6s ease-out forwards;
+    }
+
+    /* Valentine theme burst container */
+    .valentine-theme-burst {
+        position: relative;
+        width: 100%;
+        height: 100%;
+    }
+
+    .valentine-burst-heart {
+        width: 1.5rem;
+        height: 1.5rem;
+        animation: valentine-burst-heart 0.8s ease-out forwards;
+    }
+
+    .valentine-burst-heart:nth-child(1) { --burst-x: -120px; --burst-y: 100px; }
+    .valentine-burst-heart:nth-child(2) { --burst-x: -90px; --burst-y: 140px; }
+    .valentine-burst-heart:nth-child(3) { --burst-x: -60px; --burst-y: 160px; }
+    .valentine-burst-heart:nth-child(4) { --burst-x: -30px; --burst-y: 170px; }
+    .valentine-burst-heart:nth-child(5) { --burst-x: 0px; --burst-y: 180px; }
+    .valentine-burst-heart:nth-child(6) { --burst-x: 30px; --burst-y: 170px; }
+    .valentine-burst-heart:nth-child(7) { --burst-x: 60px; --burst-y: 160px; }
+    .valentine-burst-heart:nth-child(8) { --burst-x: 90px; --burst-y: 140px; }
+    .valentine-burst-heart:nth-child(9) { --burst-x: 120px; --burst-y: 100px; }
+    .valentine-burst-heart:nth-child(10) { --burst-x: -100px; --burst-y: 80px; }
+    .valentine-burst-heart:nth-child(11) { --burst-x: 100px; --burst-y: 80px; }
+    .valentine-burst-heart:nth-child(12) { --burst-x: 0px; --burst-y: 60px; }
+
+    .valentine-burst-sparkle {
+        width: 1.25rem;
+        height: 1.25rem;
+        animation: valentine-burst-sparkle 0.8s ease-out forwards;
+    }
+
+    .valentine-burst-sparkle:nth-child(1) { --burst-x: -80px; --burst-y: 120px; }
+    .valentine-burst-sparkle:nth-child(2) { --burst-x: -50px; --burst-y: 150px; }
+    .valentine-burst-sparkle:nth-child(3) { --burst-x: -20px; --burst-y: 165px; }
+    .valentine-burst-sparkle:nth-child(4) { --burst-x: 20px; --burst-y: 165px; }
+    .valentine-burst-sparkle:nth-child(5) { --burst-x: 50px; --burst-y: 150px; }
+    .valentine-burst-sparkle:nth-child(6) { --burst-x: 80px; --burst-y: 120px; }
+    .valentine-burst-sparkle:nth-child(7) { --burst-x: -70px; --burst-y: 90px; }
+    .valentine-burst-sparkle:nth-child(8) { --burst-x: 70px; --burst-y: 90px; }
+
+    /* Reduced motion support */
+    @media (prefers-reduced-motion: reduce) {
+        .valentine-burst-heart,
+        .valentine-burst-sparkle {
+            animation: none;
+            opacity: 0;
+        }
+        
+        .animate-float-up {
+            animation: none;
+        }
+        
+        .animate-heartbeat {
+            animation: none;
+        }
+    }
+}

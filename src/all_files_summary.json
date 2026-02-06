@@ -1,0 +1,20 @@
+{
+  "backend/main.mo": "Empty Motoko actor with no backend logic.",
+  "feature_evidence.json": "Feature evidence report listing animation-related Valentine page updates and their associated files.",
+  "frontend-file-summaries.txt": "Prewritten summaries of multiple frontend files for reference in build planning.",
+  "frontend/index.css": "Base Tailwind layer defining root color tokens, dark mode variables, and applying global background/foreground styles.",
+  "frontend/index.html": "HTML entry point containing the root mount node and script loader for the React app.",
+  "frontend/src/App.tsx": "Main React app component that wraps the Valentine page in a ThemeProvider and renders a themed footer.",
+  "frontend/src/components/ThemeSelector.tsx": "Dropdown component for switching themes, calling an optional onThemeChanged callback.",
+  "frontend/src/contexts/theme.tsx": "React context managing current theme, applying it to document attributes, and persisting it to localStorage.",
+  "frontend/src/hooks/useActor.ts": "Hook that creates and manages a backend actor based on Internet Identity authentication state.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Context and hooks for managing Internet Identity login, identity persistence, and authentication flow.",
+  "frontend/src/hooks/useQueries.ts": "Empty placeholder hook file indicating no backend queries are needed.",
+  "frontend/src/index.css": "Global Tailwind styles plus theme-specific OKLCH variables supporting romantic, candy, peach, mint, and lavender themes.",
+  "frontend/src/lib/themes.ts": "Defines available theme metadata, default theme, and validation helpers.",
+  "frontend/src/lib/themeStorage.ts": "Utility for saving and loading the selected theme to and from localStorage with validation.",
+  "frontend/src/main.tsx": "React entry point that initializes providers (Internet Identity, React Query) and renders the App.",
+  "frontend/src/pages/ValentinePage.tsx": "React page with interactive Valentine UI including moving buttons, floating hearts, theme switching, and success-state animations.",
+  "frontend/tailwind.config.js": "Tailwind config extending theme colors, animations, and utilities, including custom romantic theme tokens and plugin setup.",
+  "project_state.json": "Project state file describing existing features, pending requests, and theming goals for the Valentine page."
+}
